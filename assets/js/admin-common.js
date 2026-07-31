@@ -1,0 +1,2 @@
+import{shell,requireAdmin}from'./ui.js';export async function adminShell(){shell();return requireAdmin()}
+export const side=`<aside class="sidebar"><a class="brand" href="index.html"><img src="../assets/img/logo.png" alt="CNM"><span>CNM<br><small>ADMIN</small></span></a><nav><a href="index.html">Dashboard</a><a href="kelola-paket.html">Kelola Paket</a><a href="kelola-jadwal.html">Kelola Jadwal</a><a href="verifikasi-pembayaran.html">Verifikasi Pembayaran</a><a href="konfirmasi-booking.html">Konfirmasi Booking</a><a href="../index.html">Lihat Situs</a></nav></aside>`;
